@@ -428,6 +428,40 @@
   }
   .btn-secondary:hover{ background: var(--navy); color:#fff; }
 
+  /* ---------- HOTEL UGC ---------- */
+  .ugc{ background: var(--cream); }
+  .ugc-grid{
+    display:grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(30px,6vw,70px); align-items:center;
+  }
+  .ugc-text h2{
+    font-family: var(--serif); font-weight:500; font-size: clamp(28px,4vw,40px); color: var(--navy);
+    line-height:1.15; margin-bottom:18px;
+  }
+  .ugc-text p{ font-size:15.5px; line-height:1.7; color: var(--ink-soft); max-width:44ch; }
+  .ugc-videos{ display:flex; gap:22px; justify-content:center; }
+  .ugc-videos figure{ margin:0; text-align:center; flex:1 1 0; max-width:250px; min-width:0; }
+  .ugc-videos .phone-frame{ width:100%; box-sizing:border-box; padding:10px; border-radius:30px; }
+  .ugc-videos figcaption{
+    margin-top:14px; font-family: var(--mono); font-size:11px; letter-spacing:.06em;
+    text-transform:uppercase; color: var(--ink-soft);
+  }
+  .sound-btn{
+    position:absolute; top:22px; right:12px; z-index:4;
+    border:0; cursor:pointer; border-radius:100px; padding:6px 11px;
+    font-family: var(--mono); font-size:10px; letter-spacing:.04em; color:#fff;
+    background: rgba(19,36,54,0.6); backdrop-filter: blur(4px);
+  }
+  .sound-btn:focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
+  @media (max-width: 860px){
+    .ugc-grid{ grid-template-columns:1fr; text-align:center; }
+    .ugc-text p{ margin:0 auto; }
+  }
+  @media (max-width: 560px){
+    .ugc-videos{ gap:12px; }
+    .ugc-videos .phone-frame{ padding:7px; border-radius:22px; }
+    .ugc-videos .phone-screen{ border-radius:16px; }
+  }
+
   /* ---------- FOOTER ---------- */
   footer{ background: var(--navy); color: rgba(255,255,255,0.6); }
   footer .wrap{
@@ -549,6 +583,40 @@
         <li><h3>Boutique hotel &amp; UGC partnerships</h3><p>Stays filmed and written the way your guests will actually live them.</p></li>
         <li><h3>Travel product collaborations</h3><p>Gear and services tested on the road, not in a studio.</p></li>
       </ul>
+    </div>
+  </div>
+</section>
+
+<section class="ugc" id="hotel-ugc">
+  <div class="wrap section-pad">
+    <div class="ugc-grid">
+      <div class="ugc-text reveal">
+        <div class="eyebrow-dark">Hotel UGC</div>
+        <h2>Recent work: Sheraton Lincoln Harbor</h2>
+        <p>A hosted stay across the Hudson from Manhattan, filmed and narrated for the hotel to share on its own channels. One video walks through the property from check-in to the pool. The other is a mom's staycation, made for the 40+ traveler who could use a night off.</p>
+      </div>
+      <div class="ugc-videos reveal">
+        <figure>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-notch"></div>
+              <video src="media/sheraton-the-hotel.mp4" poster="media/sheraton-the-hotel-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+              <button class="sound-btn" type="button" aria-label="Turn sound on">Sound on</button>
+            </div>
+          </div>
+          <figcaption>The Hotel</figcaption>
+        </figure>
+        <figure>
+          <div class="phone-frame">
+            <div class="phone-screen">
+              <div class="phone-notch"></div>
+              <video src="media/sheraton-moms-staycation.mp4" poster="media/sheraton-moms-staycation-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+              <button class="sound-btn" type="button" aria-label="Turn sound on">Sound on</button>
+            </div>
+          </div>
+          <figcaption>Mom's Staycation</figcaption>
+        </figure>
+      </div>
     </div>
   </div>
 </section>
@@ -764,6 +832,27 @@
       }).join('');
     }catch(e){ /* keep the built-in cards */ }
   })();
+
+  // Hotel UGC: tap to hear the voiceover (one video with sound at a time)
+  document.querySelectorAll('.ugc .sound-btn').forEach(btn => {
+    btn.addEventListener('click', () => {
+      const video = btn.parentElement.querySelector('video');
+      const turnOn = video.muted;
+      document.querySelectorAll('.ugc .sound-btn').forEach(other => {
+        const v = other.parentElement.querySelector('video');
+        v.muted = true;
+        other.textContent = 'Sound on';
+        other.setAttribute('aria-label', 'Turn sound on');
+      });
+      if (turnOn){
+        video.muted = false;
+        video.currentTime = 0;
+        video.play().catch(() => {});
+        btn.textContent = 'Sound off';
+        btn.setAttribute('aria-label', 'Turn sound off');
+      }
+    });
+  });
 </script>
 
 </body>
