@@ -31,14 +31,14 @@
   <a class="nav-cta" href="/#subscribe">Subscribe</a>
 </nav>
 <header class="page-hero" style="background-image:linear-gradient(180deg,rgba(13,27,41,.62),rgba(13,27,41,.5)),url(/media/croatia-villa-pool.jpg);background-position:center">
-  <div class="wrap"><h1>Hotel content your next guest will recognize herself in.</h1><p>I photograph and film your property the way a 40+ woman actually stays in it. You get content made for your own channels.</p><a class="btn-primary" href="#inquire">Ask about dates</a></div>
+  <div class="wrap"><h1>Hotel content your next guest will recognize herself in.</h1><p>I photograph and film your property the way a 40+ woman actually stays in it. You get content made for your own channels.</p><a class="btn-primary" href="#packages">See packages</a></div>
 </header>
 <section class="pack" id="packages"><div class="wrap section-pad">
-  <h2>Three ways to work together</h2>
+  <h2>Choose your package</h2>
   <div class="pack-grid">
-    <div class="pack-card"><h3>The Hotel Stay</h3><p>One stay, and a ready-to-post set of content.</p><ul><li>10 professional photos</li><li>3 short-form vertical videos</li><li>Made for your hotel's own channels</li></ul></div>
-    <div class="pack-card"><h3>The Seasonal Refresh</h3><p>For hotels that need something new to post all year.</p><ul><li>A fresh set of photos and videos each season</li><li>One creator who already knows your property</li></ul></div>
-    <div class="pack-card"><h3>The 40+ Guest Review</h3><p>The Hotel Stay, plus an honest look at the visit from your guest's side.</p><ul><li>10 photos and 3 videos</li><li>A written report on the guest experience, from booking to checkout</li><li>Backed by 25+ years in business operations</li></ul></div>
+    <div class="pack-card"><h3>The Hotel Stay</h3><div class="price">From $850</div><p>One stay, and a ready-to-post set of content.</p><ul><li>10 professional photos</li><li>3 short-form vertical videos</li><li>Made for your hotel's own channels</li></ul><a class="btn-secondary pack-btn" href="#inquire" data-package="The Hotel Stay">Choose this package</a></div>
+    <div class="pack-card"><h3>The Seasonal Refresh</h3><div class="price">Custom quote</div><p>For hotels that need something new to post all year.</p><ul><li>A fresh set of photos and videos each season</li><li>One creator who already knows your property</li></ul><a class="btn-secondary pack-btn" href="#inquire" data-package="The Seasonal Refresh">Request a quote</a></div>
+    <div class="pack-card"><h3>The 40+ Guest Review</h3><div class="price">Custom quote</div><p>The Hotel Stay, plus an honest look at the visit from your guest's side.</p><ul><li>10 photos and 3 videos</li><li>A written report on the guest experience, from booking to checkout</li><li>Backed by 25+ years in business operations</li></ul><a class="btn-secondary pack-btn" href="#inquire" data-package="The 40+ Guest Review">Request a quote</a></div>
   </div>
 </div></section>
 <section class="ugc"><div class="wrap section-pad"><div class="ugc-grid">
@@ -77,14 +77,14 @@
 </div></div></section>
 <section class="inquire" id="inquire"><div class="wrap section-pad">
   <h2>Tell me about your property</h2>
-  <p style="color:var(--ink-soft);line-height:1.7">Share a few details and I'll reply with availability and rates. Or see the <a class="text-link" href="/media-kit.pdf" target="_blank" rel="noopener">media kit (PDF)</a> first.</p>
+  <p style="color:var(--ink-soft);line-height:1.7">Pick a package and share a few details. I'll reply with availability and next steps. Or see the <a class="text-link" href="/media-kit.pdf" target="_blank" rel="noopener">media kit (PDF)</a> first.</p>
   <form class="inq" name="hotel-inquiry" method="POST" action="/thanks/" data-netlify="true" netlify-honeypot="bot-field">
     <input type="hidden" name="form-name" value="hotel-inquiry">
     <p class="hp"><label>Leave this empty <input name="bot-field"></label></p>
     <label>Your name<input name="name" autocomplete="name" required></label>
     <label>Email<input type="email" name="email" autocomplete="email" required></label>
     <label>Hotel or brand<input name="property" autocomplete="organization" required></label>
-    <label>I'm interested in<select name="package"><option>The Hotel Stay</option><option>The Seasonal Refresh</option><option>The 40+ Guest Review</option><option>Destination feature</option><option>Something else</option></select></label>
+    <label>I'm interested in<select name="package"><option value="The Hotel Stay">The Hotel Stay (from $850)</option><option>The Seasonal Refresh</option><option>The 40+ Guest Review</option><option>Destination feature</option><option>Something else</option></select></label>
     <label class="full">Dates and details<textarea name="message" rows="5"></textarea></label>
     <button class="btn-primary" type="submit">Send inquiry</button>
   </form>
@@ -109,6 +109,10 @@
       }
     });
   });
+  // Choosing a package fills in the inquiry form
+  document.querySelectorAll('.pack-btn').forEach(b => b.addEventListener('click', () => {
+    document.querySelector('.inq select').value = b.dataset.package;
+  }));
 </script>
 <footer>
   <div class="wrap">
