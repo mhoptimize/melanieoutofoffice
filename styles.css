@@ -511,3 +511,12 @@
   .inq button{ border:0; cursor:pointer; justify-self:start; } .hp{ display:none; }
   @media (max-width:560px){ .nav{ gap:10px; } .nav-name{ font-size:13px; gap:7px; } .nav-name img{ height:20px; padding:3px 5px; } .nav-cta{ padding:8px 12px; font-size:10px; flex-shrink:0; } }
   @media (max-width:820px){ .pack-grid{ grid-template-columns:1fr; } .inq{ grid-template-columns:1fr; } .page-hero{ padding:150px 0 54px; } }
+  /* ---------- CLICK TO PLAY ---------- */
+  .play-btn{ position:absolute; inset:0; z-index:2; border:0; background:transparent; cursor:pointer; }
+  .play-btn::before{ content:''; position:absolute; left:50%; top:50%; width:58px; height:58px; transform:translate(-50%,-50%); border-radius:50%; background:rgba(19,36,54,.72); border:1.5px solid rgba(255,255,255,.75); transition:background .2s ease, opacity .2s ease; }
+  .play-btn::after{ content:''; position:absolute; left:50%; top:50%; transform:translate(-38%,-50%); border-style:solid; border-width:10px 0 10px 16px; border-color:transparent transparent transparent #fff; transition:opacity .2s ease; }
+  .play-btn:hover::before{ background:var(--dusk); }
+  .play-btn:focus-visible{ outline:3px solid var(--gold); outline-offset:-5px; border-radius:inherit; }
+  .playing .play-btn::before, .playing .play-btn::after{ opacity:0; }
+  .play-btn ~ .sound-btn{ display:none; } .playing .play-btn ~ .sound-btn{ display:block; }
+  @media (max-width:560px){ .play-btn::before{ width:46px; height:46px; } .play-btn::after{ border-width:8px 0 8px 13px; } }
