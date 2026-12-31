@@ -223,7 +223,7 @@
   }
 
   /* ---------- DISPATCHES ---------- */
-  .dispatches{ background: var(--cream-dim); }
+  .dispatches{ background: var(--cream); }
   .section-head{
     display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px;
     margin-bottom: 44px;
@@ -292,7 +292,9 @@
     .gallery-cap{ font-size:9px; }
     .cat-head{ gap:4px 14px; }
   }
-  .gallery-section{ background: var(--cream-dim); }
+  .gallery-section{ background: var(--navy); color:#fff; }
+  .gallery-section .section-head h2, .gallery-section .cat-head h3{ color:#fff; }
+  .gallery-section .section-head p, .gallery-section .cat-head p{ color: rgba(246,241,232,0.78); }
   .gallery-grid{
     display:grid;
     grid-template-columns: repeat(4, 1fr);
@@ -323,22 +325,7 @@
     .gallery-item.tall{ grid-row: span 2; }
   }
 
-  /* ---------- WATCH ---------- */
-  .watch{ background: var(--cream); }
-  .watch-grid{
-    display:grid; grid-template-columns: 0.85fr 1.15fr; gap: clamp(30px,6vw,70px);
-    align-items:center;
-  }
-  .watch-text h2{
-    font-family: var(--serif); font-weight:500; font-size: clamp(28px,4vw,40px); color: var(--navy);
-    line-height:1.15; margin-bottom:18px;
-  }
-  .watch-text p{ font-size:15.5px; line-height:1.7; color: var(--ink-soft); max-width:44ch; }
-  .watch-stats{
-    display:flex; gap:34px; margin-top:30px; flex-wrap:wrap;
-  }
-  .watch-stats .num{ font-family: var(--serif); font-weight:600; font-size:26px; color: var(--navy); }
-  .watch-stats .label{ font-family: var(--mono); font-size:10px; letter-spacing:.06em; text-transform:uppercase; color: var(--ink-soft); margin-top:4px; }
+  /* ---------- PHONE FRAME ---------- */
   .phone-frame{
     justify-self:center;
     width: min(280px, 78vw);
@@ -415,24 +402,22 @@
   }
 
   /* ---------- PARTNERS ---------- */
-  .partners{ background: var(--navy); color:#fff; }
+  .partners{ background: var(--cream-dim); }
   .partners-grid{
     display:grid; grid-template-columns: 1.15fr 1fr; gap: clamp(40px,6vw,90px); align-items:center;
   }
-  .partners .eyebrow-dark{ color: var(--gold); }
-  .partners .eyebrow-dark::before{ background: var(--gold); }
   .partners h2{
     font-family: var(--serif); font-weight:500; font-size: clamp(30px,4.4vw,48px);
-    line-height:1.1; color:#fff; margin-bottom:22px; max-width:18ch;
+    line-height:1.1; color: var(--navy); margin-bottom:22px; max-width:18ch;
   }
-  .partners-intro p{ font-size:16px; line-height:1.75; color: rgba(246,241,232,0.78); max-width:48ch; }
+  .partners-intro p{ font-size:16px; line-height:1.75; color: var(--ink-soft); max-width:48ch; }
   .partners-actions{ margin-top:34px; display:flex; align-items:center; gap:22px; flex-wrap:wrap; }
-  .partners-email{ color: rgba(246,241,232,0.8); font-size:14.5px; text-decoration:underline; text-underline-offset:4px; }
-  .partners-email:hover{ color: var(--gold); }
-  .offer-list{ list-style:none; border-top:1px solid var(--line); }
-  .offer-list li{ padding: 24px 0; border-bottom:1px solid var(--line); }
-  .offer-list h3{ font-family: var(--serif); font-weight:500; font-size:22px; color:#FFF3DE; margin-bottom:6px; }
-  .offer-list p{ font-size:15px; line-height:1.6; color: rgba(246,241,232,0.7); }
+  .partners-email{ color: var(--navy); font-size:14.5px; text-decoration:underline; text-underline-offset:4px; }
+  .partners-email:hover{ color: var(--dusk); }
+  .offer-list{ list-style:none; border-top:1px solid rgba(19,36,54,0.15); }
+  .offer-list li{ padding: 24px 0; border-bottom:1px solid rgba(19,36,54,0.15); }
+  .offer-list h3{ font-family: var(--serif); font-weight:500; font-size:22px; color: var(--navy); margin-bottom:6px; }
+  .offer-list p{ font-size:15px; line-height:1.6; color: var(--ink-soft); }
   .btn-secondary{
     display:inline-flex; align-items:center; gap:8px;
     border:1.5px solid var(--navy); color: var(--navy); text-decoration:none;
@@ -443,21 +428,23 @@
   .btn-secondary:hover{ background: var(--navy); color:#fff; }
 
   /* ---------- HOTEL UGC ---------- */
-  .ugc{ background: var(--cream); }
+  .ugc{ background: var(--dusk); color:#fff; }
+  .ugc .eyebrow-dark{ color:#FFD9A0; }
+  .ugc .eyebrow-dark::before{ background:#FFD9A0; }
   .ugc-grid{
     display:grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(30px,6vw,70px); align-items:center;
   }
   .ugc-text h2{
-    font-family: var(--serif); font-weight:500; font-size: clamp(28px,4vw,40px); color: var(--navy);
+    font-family: var(--serif); font-weight:500; font-size: clamp(28px,4vw,40px); color:#fff;
     line-height:1.15; margin-bottom:18px;
   }
-  .ugc-text p{ font-size:15.5px; line-height:1.7; color: var(--ink-soft); max-width:44ch; }
+  .ugc-text p{ font-size:15.5px; line-height:1.7; color: rgba(246,241,232,0.88); max-width:44ch; }
   .ugc-videos{ display:flex; gap:22px; justify-content:center; }
   .ugc-videos figure{ margin:0; text-align:center; flex:1 1 0; max-width:250px; min-width:0; }
   .ugc-videos .phone-frame{ width:100%; box-sizing:border-box; padding:10px; border-radius:30px; }
   .ugc-videos figcaption{
     margin-top:14px; font-family: var(--mono); font-size:11px; letter-spacing:.06em;
-    text-transform:uppercase; color: var(--ink-soft);
+    text-transform:uppercase; color: rgba(246,241,232,0.88);
   }
   .sound-btn{
     position:absolute; top:22px; right:12px; z-index:4;
@@ -502,8 +489,6 @@
     .about-photo{ position:static; }
     .about-photo img{ height:280px; }
     .card-grid{ grid-template-columns:1fr; }
-    .watch-grid{ grid-template-columns:1fr; text-align:center; }
-    .watch-stats{ justify-content:center; }
     .dest-item{ flex:1 1 45%; }
   }
   @media (max-width: 560px){
@@ -522,7 +507,6 @@
     <a href="#gallery">Gallery</a>
     <a href="#brands">Work with me</a>
     <a href="#dispatches">Dispatches</a>
-    <a href="#watch">Watch</a>
     <a href="#destinations">Destinations</a>
   </div>
   <a class="nav-cta" href="#subscribe">Subscribe</a>
@@ -749,30 +733,6 @@
           <div class="postcard-meta"><span>Dispatch 06</span><span>Italy</span></div>
         </div>
       </article>
-    </div>
-  </div>
-</section>
-
-<section class="watch" id="watch">
-  <div class="wrap section-pad">
-    <div class="watch-grid">
-      <div class="watch-text reveal">
-        <div class="eyebrow-dark">As seen on TikTok</div>
-        <h2>The video that traveled the farthest.</h2>
-        <p>A quiet table in Paris, a question that followed me home across an ocean, and a caption that clearly struck a nerve. Here's the actual clip, captions and all.</p>
-        <div class="watch-stats">
-          <div><div class="num">27.2K</div><div class="label">Views</div></div>
-          <div><div class="num">996</div><div class="label">Likes</div></div>
-          <div><div class="num">32</div><div class="label">Saves</div></div>
-        </div>
-      </div>
-      <div class="phone-frame reveal">
-        <div class="phone-screen">
-          <div class="phone-notch"></div>
-          <video src="media/video-4.mp4" poster="media/video-poster-4.jpg" autoplay muted loop playsinline></video>
-          <div class="phone-badge"><span>@melanie.outofoffice</span><span>Paris, France</span></div>
-        </div>
-      </div>
     </div>
   </div>
 </section>
