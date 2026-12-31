@@ -3,505 +3,25 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Melanie, Out of Office — Travel by Melanie Hedrick</title>
-<meta name="description" content="Solo travel through Europe and beyond for women who want the good hotel, the real costs, and a return ticket. By NATJA member Melanie Hedrick.">
+<title>Solo Travel for Women 40+ | Melanie, Out of Office</title>
+<meta name="description" content="Solo travel for women 40+ who are ready to hit play again. Stories from Europe and beyond, plus hotel UGC, by NATJA member Melanie Hedrick.">
 <link rel="canonical" href="https://melanieoutofoffice.com/">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://melanieoutofoffice.com/">
 <meta property="og:title" content="Melanie, Out of Office">
-<meta property="og:description" content="Seeing the world now, not someday. Solo travel through Europe and beyond, with the real costs and a return ticket.">
+<meta property="og:description" content="Seeing the world now, not someday. Solo travel for women 40+, with a return ticket.">
 <meta property="og:image" content="https://melanieoutofoffice.com/media/hero-background.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;0,9..144,600;1,9..144,400&family=Inter:wght@400;500;600&family=Space+Mono:wght@400;700&display=swap" rel="stylesheet">
-<style>
-  :root{
-    --navy:#132436;
-    --dusk:#2C5F6F;
-    --gold:#E8A854;
-    --coral2:#E2735A;
-    --cream:#F6F1E8;
-    --cream-dim:#EAE2D2;
-    --ink:#20242B;
-    --ink-soft:#5B6470;
-    --line: rgba(246,241,232,0.18);
-    --serif: 'Fraunces', serif;
-    --sans: 'Inter', sans-serif;
-    --mono: 'Space Mono', monospace;
-  }
-  *{box-sizing:border-box; margin:0; padding:0;}
-  html{scroll-behavior:smooth;}
-  body{
-    font-family: var(--sans);
-    color: var(--ink);
-    background: var(--cream);
-    -webkit-font-smoothing:antialiased;
-    overflow-x:hidden;
-  }
-  a{color:inherit;}
-  img{max-width:100%; display:block;}
-
-  /* ---------- NAV ---------- */
-  .nav{
-    position:fixed; top:0; left:0; right:0; z-index:50;
-    display:flex; align-items:center; justify-content:space-between;
-    padding: 22px clamp(20px,5vw,64px);
-    transition: background .4s ease, padding .4s ease, box-shadow .4s ease;
-  }
-  .nav.scrolled{
-    background: rgba(19,36,54,0.92);
-    backdrop-filter: blur(8px);
-    padding: 14px clamp(20px,5vw,64px);
-    box-shadow: 0 1px 0 var(--line);
-  }
-  .nav-name{
-    font-family: var(--serif); font-weight:600; font-size:17px;
-    color:#fff; letter-spacing:.01em;
-    display:flex; align-items:center; gap:9px;
-  }
-  .nav-name img{ height:34px; width:auto; background:#fff; padding:4px 8px; border-radius:6px; box-sizing:content-box; }
-  @media (max-width: 560px){ .nav-name{ font-size:15px; white-space:nowrap; } .nav-name img{ height:24px; padding:3px 6px; } }
-  .nav-name span{ color: var(--gold); }
-  .nav-links{
-    display:flex; gap:clamp(16px,3vw,34px); align-items:center;
-    font-family: var(--mono); font-size:11px; letter-spacing:.08em;
-    text-transform:uppercase; color: rgba(255,255,255,0.75);
-  }
-  .nav-links a{ text-decoration:none; transition: color .2s ease; }
-  .nav-links a:hover{ color: var(--gold); }
-  .nav-cta{
-    border:1px solid rgba(255,255,255,0.4); border-radius:100px;
-    padding:8px 18px; font-family:var(--mono); font-size:11px;
-    letter-spacing:.06em; text-transform:uppercase; text-decoration:none;
-    color:#fff; transition: all .25s ease;
-  }
-  .nav-cta:hover{ background:var(--gold); border-color:var(--gold); color:var(--navy); }
-
-  /* ---------- HERO ---------- */
-  .hero{
-    position:relative;
-    height:100vh; min-height:640px;
-    display:flex; flex-direction:column; justify-content:flex-end;
-    background-image:
-      linear-gradient(180deg, rgba(13,27,41,0.55) 0%, rgba(13,27,41,0.15) 38%, rgba(13,27,41,0.1) 55%, rgba(13,27,41,0.75) 100%),
-      url(media/hero-background.jpg);
-    background-size: cover;
-    background-position: 70% 38%;
-    overflow:hidden;
-  }
-  .hero::before{ display:none; }
-  .horizon-line{
-    position:absolute; left:0; right:0; top:38%;
-    height:1px; background: linear-gradient(90deg, transparent, rgba(255,236,205,.55), transparent);
-  }
-  .hero-content{
-    position:relative; z-index:5;
-    padding: 0 clamp(20px,6vw,80px) clamp(56px,9vw,110px);
-    max-width: 980px;
-  }
-  .eyebrow{
-    font-family: var(--mono); font-size:12px; letter-spacing:.16em; text-transform:uppercase;
-    color: rgba(255,244,225,0.85); margin-bottom:22px; display:flex; align-items:center; gap:10px;
-  }
-  .eyebrow::before{ content:''; width:26px; height:1px; background: rgba(255,244,225,0.65); display:inline-block; }
-  .hero h1{
-    font-family: var(--serif); font-weight:400; font-style:italic;
-    font-size: clamp(40px, 7.4vw, 96px);
-    line-height: 0.98;
-    color:#fff;
-    letter-spacing:-0.01em;
-    text-shadow: 0 2px 30px rgba(0,0,0,0.25);
-  }
-  .hero h1 em{ font-style:normal; font-weight:600; color:#FFF3DE;}
-  .hero-tagline{
-    margin-top:22px; max-width:560px;
-    font-family: var(--serif); font-style:italic; font-weight:400;
-    font-size: clamp(16px,2vw,20px); line-height:1.55;
-    color: rgba(255,246,232,0.92);
-  }
-  .hero-actions{
-    margin-top:38px; display:flex; align-items:center; gap:22px; flex-wrap:wrap;
-  }
-  .btn-primary{
-    display:inline-flex; align-items:center; gap:10px;
-    background: var(--gold); color: var(--navy);
-    font-family: var(--mono); font-size:12.5px; letter-spacing:.06em; text-transform:uppercase;
-    font-weight:700; text-decoration:none;
-    padding: 15px 26px; border-radius:100px;
-    transition: transform .25s ease, box-shadow .25s ease;
-    box-shadow: 0 8px 24px rgba(232,168,84,0.28);
-  }
-  .btn-primary:hover{ transform: translateY(-2px); box-shadow: 0 12px 30px rgba(232,168,84,0.4); }
-  .btn-primary .arrow{ transition: transform .25s ease; }
-  .btn-primary:hover .arrow{ transform: translateX(3px); }
-  .hero-sub-cta{
-    font-family: var(--mono); font-size:11.5px; color: rgba(255,244,225,0.72); letter-spacing:.04em;
-  }
-
-  .social-row{ display:flex; gap:10px; flex-wrap:wrap; }
-  .social{
-    width:38px; height:38px; border-radius:50%; display:inline-flex; align-items:center; justify-content:center;
-    border:1px solid rgba(255,244,225,0.35); color: rgba(255,244,225,0.88);
-    transition: background .2s ease, color .2s ease, border-color .2s ease;
-  }
-  .social svg{ width:17px; height:17px; }
-  .social:hover, .social:focus-visible{ background: var(--gold); border-color: var(--gold); color: var(--navy); }
-  .social:focus-visible{ outline:2px solid #fff; outline-offset:2px; }
-  .hero-social{ display:flex; align-items:center; gap:16px; flex-wrap:wrap; }
-  .footer-links{ display:flex; align-items:center; gap:20px; flex-wrap:wrap; }
-  footer .social{ width:34px; height:34px; border-color: rgba(255,255,255,0.25); color: rgba(255,255,255,0.8); }
-  footer .social svg{ width:15px; height:15px; }
-
-  /* ---------- SECTION GENERIC ---------- */
-  section{ position:relative; }
-  .wrap{ max-width:1100px; margin:0 auto; padding: 0 clamp(20px,6vw,64px); }
-  .section-pad{ padding-top: clamp(70px,10vw,120px); padding-bottom: clamp(70px,10vw,120px); }
-  .eyebrow-dark{
-    font-family: var(--mono); font-size:11.5px; letter-spacing:.14em; text-transform:uppercase;
-    color: var(--dusk); display:flex; align-items:center; gap:10px; margin-bottom:18px;
-  }
-  .eyebrow-dark::before{ content:''; width:22px; height:1px; background: var(--dusk); display:inline-block; }
-
-  /* ---------- ABOUT ---------- */
-  .about{ background: var(--cream); }
-  .about-grid{
-    display:grid; grid-template-columns: 0.85fr 1.15fr 1fr; gap: clamp(24px,4vw,44px);
-    align-items:start;
-  }
-  .about-photo{
-    border-radius:18px; overflow:hidden; position:sticky; top:100px;
-  }
-  .about-photo img{ width:100%; height:420px; object-fit:cover; object-position: center 15%; display:block; }
-  .about-photo-cap{
-    font-family: var(--mono); font-size:10.5px; letter-spacing:.04em; color: var(--ink-soft);
-    margin-top:10px; text-transform:uppercase; text-align:center;
-  }
-  .about h2{
-    font-family: var(--serif); font-weight:500; font-size: clamp(28px,4vw,42px);
-    line-height:1.15; color: var(--navy); margin-bottom:22px;
-  }
-  .about p{
-    font-size:16px; line-height:1.75; color: var(--ink-soft); max-width:52ch;
-  }
-  .about p + p{ margin-top:16px; }
-  .tag-row{ display:flex; flex-wrap:wrap; gap:10px; margin-top:30px; }
-  .natja-badge{
-    display:flex; align-items:center; gap:10px; margin-top:20px;
-    padding-top:18px; border-top:1px solid rgba(19,36,54,0.1);
-  }
-  .natja-badge img{ height:64px; width:auto; }
-  .natja-badge span{
-    font-family: var(--mono); font-size:10.5px; letter-spacing:.04em; text-transform:uppercase;
-    color: var(--ink-soft);
-  }
-  .tag{
-    font-family: var(--mono); font-size:11px; letter-spacing:.05em; text-transform:uppercase;
-    background: var(--cream-dim); color: var(--navy);
-    padding: 9px 15px; border-radius:100px; border:1px solid rgba(19,36,54,0.08);
-  }
-  .stat-card{
-    background: var(--navy); border-radius:18px; overflow:hidden;
-  }
-  .stat-card-photo{ width:100%; height:170px; object-fit:cover; object-position: center 20%; display:block; }
-  .stat-card-body{
-    padding: 28px 26px;
-    display:grid; grid-template-columns:1fr 1fr; gap: 24px 18px;
-  }
-  .stat-card .stat{ }
-  .stat-card .num{
-    font-family: var(--serif); font-weight:500; font-size: 32px; color:#fff; line-height:1;
-  }
-  .stat-card .label{
-    font-family: var(--mono); font-size:10px; letter-spacing:.08em; text-transform:uppercase;
-    color: rgba(255,255,255,0.55); margin-top:8px;
-  }
-  .stat-card .quote{
-    grid-column: 1 / -1; margin-top:6px; padding-top:22px; border-top:1px solid var(--line);
-    font-family: var(--serif); font-style:italic; font-size:14.5px; line-height:1.6;
-    color: rgba(255,244,225,0.9);
-  }
-
-  /* ---------- DISPATCHES ---------- */
-  .dispatches{ background: var(--cream); }
-  .section-head{
-    display:flex; justify-content:space-between; align-items:flex-end; flex-wrap:wrap; gap:20px;
-    margin-bottom: 44px;
-  }
-  .section-head h2{
-    font-family: var(--serif); font-weight:500; font-size: clamp(28px,4vw,40px); color: var(--navy);
-  }
-  .section-head p{ font-size:14.5px; color: var(--ink-soft); max-width:34ch; }
-  .card-grid{
-    display:grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap:22px;
-  }
-  .postcard{
-    background:#fff; border-radius: 16px; overflow:hidden;
-    border:1px solid rgba(19,36,54,0.08);
-    transition: transform .3s ease, box-shadow .3s ease;
-  }
-  .postcard:hover{ transform: translateY(-5px); box-shadow: 0 18px 40px rgba(19,36,54,0.12); }
-  .postcard-top{
-    height:190px; position:relative;
-    display:flex; align-items:flex-end; padding:18px 20px;
-    overflow:hidden;
-  }
-  .postcard-top img{
-    position:absolute; inset:0; width:100%; height:100%; object-fit:cover; z-index:0;
-  }
-  .postcard-top::after{
-    content:''; position:absolute; inset:0; z-index:1;
-    background: linear-gradient(180deg, rgba(19,36,54,0) 40%, rgba(19,36,54,0.55) 100%);
-  }
-  .postcard-top.rain{
-    background:
-      repeating-linear-gradient(105deg, rgba(255,255,255,0.10) 0 1px, transparent 1px 14px),
-      linear-gradient(160deg, #2C5F6F 0%, #132436 100%);
-  }
-  .postcard-loc{ position:relative; z-index:2; }
-  .postcard-loc{
-    font-family: var(--mono); font-size:11px; letter-spacing:.06em; text-transform:uppercase;
-    color: rgba(255,255,255,0.9);
-  }
-  .postcard-body{ padding: 22px 20px 26px; }
-  .postcard-body h3{
-    font-family: var(--serif); font-weight:500; font-size:19px; color: var(--navy); line-height:1.3;
-    margin-bottom:10px;
-  }
-  .postcard-body p{
-    font-size:13.5px; line-height:1.65; color: var(--ink-soft);
-  }
-  .postcard-meta{
-    margin-top:16px; padding-top:14px; border-top:1px dashed rgba(19,36,54,0.15);
-    display:flex; justify-content:space-between; font-family:var(--mono); font-size:10.5px;
-    letter-spacing:.04em; color: var(--dusk); text-transform:uppercase;
-  }
-
-  /* ---------- GALLERY ---------- */
-  .cat{ margin-top:52px; }
-  .cat:first-of-type{ margin-top:0; }
-  .cat-head{ display:flex; align-items:baseline; gap:18px; flex-wrap:wrap; margin-bottom:18px; }
-  .cat-head h3{ font-family:var(--serif); font-weight:500; font-size:clamp(23px,2.6vw,31px); margin:0; }
-  .cat-head p{ margin:0; font-size:15px; color:var(--ink-soft); }
-  .cat-grid{ display:grid; grid-template-columns:repeat(4,1fr); grid-auto-rows:340px; gap:14px; }
-  .cat-grid-w{ grid-auto-rows:290px; }
-  .cat-grid-3{ grid-template-columns:repeat(3,1fr); }
-  .cat-grid .wide{ grid-column:span 2; }
-  @media (max-width:820px){
-    .cat-grid, .cat-grid-3{ grid-template-columns:repeat(2,1fr); grid-auto-rows:220px; gap:10px; }
-    .gallery-cap{ font-size:9px; }
-    .cat-head{ gap:4px 14px; }
-  }
-  .gallery-section{ background: var(--navy); color:#fff; }
-  .gallery-section .section-head h2, .gallery-section .cat-head h3{ color:#fff; }
-  .gallery-section .section-head p, .gallery-section .cat-head p{ color: rgba(246,241,232,0.78); }
-  .gallery-grid{
-    display:grid;
-    grid-template-columns: repeat(4, 1fr);
-    grid-auto-rows: 180px;
-    gap:14px;
-  }
-  .gallery-item{
-    position:relative; border-radius:14px; overflow:hidden;
-    grid-row: span 1;
-  }
-  .gallery-item.tall{ grid-row: span 2; }
-  .gallery-item img, .gallery-item video{
-    width:100%; height:100%; object-fit:cover; display:block;
-    transition: transform .5s ease;
-  }
-  .gallery-item:hover img, .gallery-item:hover video{ transform: scale(1.06); }
-  .gallery-cap{
-    position:absolute; bottom:10px; left:10px; z-index:2;
-    font-family: var(--mono); font-size:10px; letter-spacing:.04em; text-transform:uppercase;
-    color:#fff; background: rgba(19,36,54,0.55); backdrop-filter: blur(3px);
-    padding:5px 10px; border-radius:100px;
-  }
-  @media (max-width: 860px){
-    .gallery-grid{ grid-template-columns: repeat(2, 1fr); grid-auto-rows:150px; }
-  }
-  @media (max-width: 560px){
-    .gallery-grid{ grid-template-columns: repeat(2, 1fr); grid-auto-rows:130px; }
-    .gallery-item.tall{ grid-row: span 2; }
-  }
-
-  /* ---------- PHONE FRAME ---------- */
-  .phone-frame{
-    justify-self:center;
-    width: min(280px, 78vw);
-    border-radius: 34px;
-    padding: 12px;
-    background: var(--navy);
-    box-shadow: 0 30px 60px rgba(19,36,54,0.25);
-  }
-  .phone-screen{
-    position:relative; border-radius:24px; overflow:hidden; background:#000;
-    aspect-ratio: 9/16;
-  }
-  .phone-screen video{
-    width:100%; height:100%; object-fit:cover; display:block;
-  }
-  .phone-notch{
-    position:absolute; top:8px; left:50%; transform:translateX(-50%);
-    width:70px; height:6px; border-radius:6px; background: rgba(255,255,255,0.35); z-index:3;
-  }
-  .phone-badge{
-    position:absolute; bottom:12px; left:12px; right:12px; z-index:3;
-    display:flex; justify-content:space-between; align-items:center;
-    font-family: var(--mono); font-size:10px; letter-spacing:.03em; color:#fff;
-    background: rgba(19,36,54,0.55); backdrop-filter: blur(4px);
-    padding:8px 12px; border-radius:100px;
-  }
-
-  .destinations{ background: var(--navy); color:#fff; }
-  .destinations .eyebrow-dark{ color: var(--gold); }
-  .destinations .eyebrow-dark::before{ background: var(--gold); }
-  .destinations h2{
-    font-family: var(--serif); font-weight:500; font-style:italic; font-size: clamp(26px,3.6vw,38px);
-    max-width:18ch; line-height:1.2; margin-bottom:40px; color:#fff;
-  }
-  .dest-list{
-    display:flex; flex-wrap:wrap; gap: 0;
-    border-top:1px solid var(--line);
-  }
-  .dest-item{
-    flex:1 1 auto; min-width:150px;
-    padding:20px 22px; border-bottom:1px solid var(--line); border-right:1px solid var(--line);
-    font-family: var(--mono); font-size:12.5px; letter-spacing:.03em; text-transform:uppercase;
-    color: rgba(255,255,255,0.82);
-    display:flex; align-items:center; gap:10px;
-  }
-  .dest-item .idx{ color: var(--gold); font-size:11px; }
-
-  /* ---------- SUBSCRIBE ---------- */
-  .subscribe{
-    background: linear-gradient(180deg, #16324A 0%, #2C5F6F 55%, #B98A5E 100%);
-    color:#fff; text-align:center;
-  }
-  .subscribe .wrap{ max-width:640px; }
-  .subscribe h2{
-    font-family: var(--serif); font-weight:400; font-style:italic; font-size: clamp(30px,5vw,52px);
-    line-height:1.15; margin-bottom:18px;
-  }
-  .subscribe p{
-    font-size:15.5px; color: rgba(255,244,225,0.85); line-height:1.7; max-width:44ch; margin:0 auto 36px;
-  }
-  .sub-form{
-    display:flex; gap:10px; max-width:440px; margin:0 auto; flex-wrap:wrap; justify-content:center;
-  }
-  .sub-form input{
-    flex:1 1 220px;
-    padding:15px 18px; border-radius:100px; border:1px solid rgba(255,255,255,0.35);
-    background: rgba(255,255,255,0.08); color:#fff; font-family:var(--sans); font-size:14px;
-  }
-  .sub-form input::placeholder{ color: rgba(255,255,255,0.55); }
-  .sub-form input:focus{ outline:2px solid var(--gold); outline-offset:2px; }
-  .sub-note{
-    margin-top:16px; font-family: var(--mono); font-size:11px; letter-spacing:.03em;
-    color: rgba(255,244,225,0.65);
-  }
-
-  /* ---------- PARTNERS ---------- */
-  .partners{ background: var(--cream-dim); }
-  .partners-grid{
-    display:grid; grid-template-columns: 1.15fr 1fr; gap: clamp(40px,6vw,90px); align-items:center;
-  }
-  .partners h2{
-    font-family: var(--serif); font-weight:500; font-size: clamp(30px,4.4vw,48px);
-    line-height:1.1; color: var(--navy); margin-bottom:22px; max-width:18ch;
-  }
-  .partners-intro p{ font-size:16px; line-height:1.75; color: var(--ink-soft); max-width:48ch; }
-  .partners-actions{ margin-top:34px; display:flex; align-items:center; gap:22px; flex-wrap:wrap; }
-  .partners-email{ color: var(--navy); font-size:14.5px; text-decoration:underline; text-underline-offset:4px; }
-  .partners-email:hover{ color: var(--dusk); }
-  .offer-list{ list-style:none; border-top:1px solid rgba(19,36,54,0.15); }
-  .offer-list li{ padding: 24px 0; border-bottom:1px solid rgba(19,36,54,0.15); }
-  .offer-list h3{ font-family: var(--serif); font-weight:500; font-size:22px; color: var(--navy); margin-bottom:6px; }
-  .offer-list p{ font-size:15px; line-height:1.6; color: var(--ink-soft); }
-  .btn-secondary{
-    display:inline-flex; align-items:center; gap:8px;
-    border:1.5px solid var(--navy); color: var(--navy); text-decoration:none;
-    font-family:var(--mono); font-size:11.5px; letter-spacing:.06em; text-transform:uppercase;
-    padding:13px 22px; border-radius:100px; white-space:nowrap;
-    transition: background .25s ease, color .25s ease;
-  }
-  .btn-secondary:hover{ background: var(--navy); color:#fff; }
-
-  /* ---------- HOTEL UGC ---------- */
-  .ugc{ background: var(--dusk); color:#fff; }
-  .ugc .eyebrow-dark{ color:#FFD9A0; }
-  .ugc .eyebrow-dark::before{ background:#FFD9A0; }
-  .ugc-grid{
-    display:grid; grid-template-columns: 0.9fr 1.1fr; gap: clamp(30px,6vw,70px); align-items:center;
-  }
-  .ugc-text h2{
-    font-family: var(--serif); font-weight:500; font-size: clamp(28px,4vw,40px); color:#fff;
-    line-height:1.15; margin-bottom:18px;
-  }
-  .ugc-text p{ font-size:15.5px; line-height:1.7; color: rgba(246,241,232,0.88); max-width:44ch; }
-  .ugc-videos{ display:flex; gap:22px; justify-content:center; }
-  .ugc-videos figure{ margin:0; text-align:center; flex:1 1 0; max-width:250px; min-width:0; }
-  .ugc-videos .phone-frame{ width:100%; box-sizing:border-box; padding:10px; border-radius:30px; }
-  .ugc-videos figcaption{
-    margin-top:14px; font-family: var(--mono); font-size:11px; letter-spacing:.06em;
-    text-transform:uppercase; color: rgba(246,241,232,0.88);
-  }
-  .sound-btn{
-    position:absolute; top:22px; right:12px; z-index:4;
-    border:0; cursor:pointer; border-radius:100px; padding:6px 11px;
-    font-family: var(--mono); font-size:10px; letter-spacing:.04em; color:#fff;
-    background: rgba(19,36,54,0.6); backdrop-filter: blur(4px);
-  }
-  .sound-btn:focus-visible{ outline:2px solid var(--gold); outline-offset:2px; }
-  @media (max-width: 860px){
-    .ugc-grid{ grid-template-columns:1fr; text-align:center; }
-    .ugc-text p{ margin:0 auto; }
-  }
-  @media (max-width: 560px){
-    .ugc-videos{ gap:12px; }
-    .ugc-videos .phone-frame{ padding:7px; border-radius:22px; }
-    .ugc-videos .phone-screen{ border-radius:16px; }
-  }
-
-  /* ---------- FOOTER ---------- */
-  footer{ background: var(--navy); color: rgba(255,255,255,0.6); }
-  footer .wrap{
-    display:flex; justify-content:space-between; align-items:center; flex-wrap:wrap; gap:14px;
-    padding-top:30px; padding-bottom:30px;
-    font-family: var(--mono); font-size:11px; letter-spacing:.03em;
-  }
-  footer a{ text-decoration:none; color: rgba(255,255,255,0.75); }
-  footer a:hover{ color: var(--gold); }
-
-  /* ---------- REVEAL ---------- */
-  .reveal{ opacity:0; transform: translateY(18px); transition: opacity .7s ease, transform .7s ease; }
-  .reveal.in{ opacity:1; transform:none; }
-
-  @media (prefers-reduced-motion: reduce){
-    html{ scroll-behavior:auto; }
-    .reveal{ opacity:1; transform:none; transition:none; }
-    .postcard, .btn-primary{ transition:none; }
-  }
-
-  /* ---------- RESPONSIVE ---------- */
-  @media (max-width: 860px){
-    .about-grid{ grid-template-columns:1fr; }
-    .about-photo{ position:static; }
-    .about-photo img{ height:280px; }
-    .card-grid{ grid-template-columns:1fr; }
-    .dest-item{ flex:1 1 45%; }
-  }
-  @media (max-width: 560px){
-    .nav-links{ display:none; }
-    .dest-item{ flex:1 1 100%; }
-    .partners-grid{ grid-template-columns:1fr; }
-  }
-</style>
+<link rel="stylesheet" href="/styles.css">
+<script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "name": "Melanie, Out of Office", "url": "https://melanieoutofoffice.com/", "publisher": {"@id": "https://melanieoutofoffice.com/#melanie"}}, {"@type": "Person", "@id": "https://melanieoutofoffice.com/#melanie", "name": "Melanie Hedrick", "jobTitle": "Travel journalist and hotel UGC creator", "url": "https://melanieoutofoffice.com/", "image": "https://melanieoutofoffice.com/media/melanie-hedrick.jpg", "memberOf": {"@type": "Organization", "name": "North American Travel Journalists Association"}, "sameAs": ["https://www.tiktok.com/@melanie.outofoffice", "https://www.instagram.com/melanie.outofoffice/", "https://www.facebook.com/melanie.hedrick.2025", "https://melanieoutofoffice.substack.com"]}]}</script>
 </head>
 <body>
 
 <nav class="nav" id="nav">
-  <div class="nav-name">Melanie, Out of Office <img src="media/natja-verified-member.png" alt="NATJA Verified Member"></div>
+  <div class="nav-name">Melanie, Out of Office <img src="/media/natja-verified-member.png" alt="NATJA Verified Member"></div>
   <div class="nav-links">
     <a href="#about">About</a>
     <a href="#gallery">Gallery</a>
@@ -515,8 +35,7 @@
 <header class="hero">
   <div class="horizon-line"></div>
   <div class="hero-content">
-    <div class="eyebrow">Solo travel, Europe &amp; beyond. Return ticket included.</div>
-    <h1>Melanie,<br>Out of <em>Office</em></h1>
+    <h1><span class="eyebrow">Solo travel for women 40+. Return ticket included.</span>Melanie,<br>Out of <em>Office</em></h1>
     <p class="hero-tagline">Seeing the world now, not someday. Back in time to water the plants.</p>
     <div class="hero-actions">
       <a class="btn-primary" href="#subscribe">Read the dispatches <span class="arrow">→</span></a>
@@ -529,13 +48,13 @@
   <div class="wrap section-pad">
     <div class="about-grid">
       <div class="about-photo reveal">
-        <img src="media/melanie-hedrick.jpg" alt="Melanie Hedrick">
+        <img src="/media/melanie-hedrick.jpg" alt="Melanie Hedrick">
         <div class="about-photo-cap">Currently out of office</div>
       </div>
       <div class="reveal">
         <div class="eyebrow-dark">About</div>
         <h2>The auto-reply is on. I'm somewhere with a view.</h2>
-        <p>Melanie Hedrick has been to 27 countries and still has a mailing address, a calendar, and a life she genuinely likes coming home to. She travels solo through Europe and beyond — champagne on a flower-draped London terrace, paragliding over the French Alps, sunset swims off the Croatian coast — and brings back the details that make it doable: where to stay, what it actually costs, and which splurges are worth every euro.</p>
+        <p>Melanie Hedrick has been to 27 countries and still has a mailing address, a calendar, and a life she genuinely likes coming home to. She travels solo through Europe and beyond — champagne on a flower-draped London terrace, paragliding over the French Alps, sunset swims off the Croatian coast — and brings back the details that make it doable: where to stay, what to pack, and which moments are worth rearranging your calendar for. <a class="text-link" href="/solo-travel-women-over-40/">More on solo travel after 40</a>.</p>
         <p>This is travel for women who've run the meetings, the carpools, and the group chat, and would now like the room with the balcony, thank you. Not a gap year. Not a someday list. Just well-planned time out of office, taken now.</p>
         <div class="tag-row">
           <span class="tag">Solo Travel</span>
@@ -546,12 +65,12 @@
           <span class="tag">City &amp; Culture</span>
         </div>
         <div class="natja-badge">
-          <img src="media/natja-verified-member.png" alt="North American Travel Journalists Association logo">
+          <img src="/media/natja-verified-member.png" alt="North American Travel Journalists Association logo">
           <span>Verified NATJA Media Member</span>
         </div>
       </div>
       <div class="stat-card reveal">
-        <img class="stat-card-photo" src="media/melanie-hiking-near-geneva-switzerland.jpg" alt="Melanie hiking near Geneva, Switzerland">
+        <img class="stat-card-photo" src="/media/melanie-hiking-near-geneva-switzerland.jpg" alt="Melanie hiking near Geneva, Switzerland">
         <div class="stat-card-body">
           <div class="stat"><div class="num">27</div><div class="label">Countries Traveled</div></div>
           <div class="stat"><div class="num">27.2K</div><div class="label">Top Video Views</div></div>
@@ -576,10 +95,10 @@
         <p>A real trip that fits a real life.</p>
       </div>
       <div class="cat-grid">
-        <div class="gallery-item"><img src="media/manhattan-skyline-golden-hour-from-weehawken.jpg" alt="Lower Manhattan skyline at golden hour, seen across the Hudson from Weehawken" loading="lazy"><span class="gallery-cap">NYC Skyline</span></div>
-        <div class="gallery-item"><img src="media/eiffel-tower-lit-up-gold-at-night.jpg" alt="Eiffel Tower lit up gold at night" loading="lazy"><span class="gallery-cap">Paris, France</span></div>
-        <div class="gallery-item"><img src="media/canal-side-church-in-venice-at-dusk.jpg" alt="Canal-side church in Venice at dusk" loading="lazy"><span class="gallery-cap">Venice, Italy</span></div>
-        <div class="gallery-item"><img src="media/beachfront-high-rise-resort-in-fort-lauderdal.jpg" alt="Beachfront high-rise resort in Fort Lauderdale, Florida" loading="lazy"><span class="gallery-cap">Fort Lauderdale, FL</span></div>
+        <div class="gallery-item"><img src="/media/manhattan-skyline-golden-hour-from-weehawken.jpg" alt="Lower Manhattan skyline at golden hour, seen across the Hudson from Weehawken" loading="lazy"><span class="gallery-cap">NYC Skyline</span></div>
+        <div class="gallery-item"><img src="/media/eiffel-tower-lit-up-gold-at-night.jpg" alt="Eiffel Tower lit up gold at night" loading="lazy"><span class="gallery-cap">Paris, France</span></div>
+        <div class="gallery-item"><img src="/media/canal-side-church-in-venice-at-dusk.jpg" alt="Canal-side church in Venice at dusk" loading="lazy"><span class="gallery-cap">Venice, Italy</span></div>
+        <div class="gallery-item"><img src="/media/beachfront-high-rise-resort-in-fort-lauderdal.jpg" alt="Beachfront high-rise resort in Fort Lauderdale, Florida" loading="lazy"><span class="gallery-cap">Fort Lauderdale, FL</span></div>
       </div>
     </div>
     <div class="cat reveal" id="upgraded">
@@ -588,17 +107,17 @@
         <p>You've earned this one.</p>
       </div>
       <div class="cat-grid cat-grid-w">
-        <div class="gallery-item"><img src="media/croatia-villa-garden-and-sea.jpg" alt="Villa garden with a sun lounger and flowers above the Adriatic at golden hour" loading="lazy"><span class="gallery-cap">Villa, Croatia</span></div>
-        <div class="gallery-item"><video src="media/croatia-villa-tour.mp4" poster="media/croatia-villa-tour-poster.jpg" autoplay muted loop playsinline></video><span class="gallery-cap">Villa, Croatia</span></div>
-        <div class="gallery-item"><img src="media/rescue-spa-glowing-shelf-new-york.jpg" alt="Glowing reclaimed-wood shelf with colorful serum bottles against a white brick wall at Rescue Spa, New York" loading="lazy"><span class="gallery-cap">Rescue Spa, NYC</span></div>
-        <div class="gallery-item"><img src="media/champagne-over-the-city-lights-japan.jpg" alt="Sparkling wine and a flute in front of city lights at night in Tokyo, Japan" loading="lazy" style="object-position:60% 100%"><span class="gallery-cap">Tokyo, Japan</span></div>
-        <div class="gallery-item"><img src="media/croatia-villa-pool.jpg" alt="Turquoise pool seen through floor-to-ceiling glass at a Croatian villa" loading="lazy" style="object-position:50% 80%"><span class="gallery-cap">Villa, Croatia</span></div>
-        <div class="gallery-item"><img src="media/sunset-over-the-rocks-croatia.jpg" alt="Sunset over the sea and rocky shore in Croatia" loading="lazy"><span class="gallery-cap">Croatia</span></div>
-        <div class="gallery-item wide"><img src="media/cafe-dior-menu-and-napkin-japan.jpg" alt="Café Dior menu and napkin on a set table in Japan" loading="lazy"><span class="gallery-cap">Café Dior, Japan</span></div>
-        <div class="gallery-item"><video src="media/rescue-spa-lounge-new-york.mp4" poster="media/rescue-spa-lounge-new-york-poster.jpg" autoplay muted loop playsinline></video><span class="gallery-cap">Rescue Spa, NYC</span></div>
-        <div class="gallery-item"><img src="media/melanie-with-champagne-on-a-london-terrace.jpg" alt="Melanie with a glass of champagne on a flower-filled terrace in London" loading="lazy"><span class="gallery-cap">London, England</span></div>
-        <div class="gallery-item"><img src="media/pink-flower-ceiling-bar-new-york.jpg" alt="Bar with a ceiling of pink flowers, New York" loading="lazy"><span class="gallery-cap">New York City</span></div>
-        <div class="gallery-item"><img src="media/steps-down-to-turquoise-water-in-croatia.jpg" alt="Steps down to turquoise water in Croatia" loading="lazy"><span class="gallery-cap">Croatia</span></div>
+        <div class="gallery-item"><img src="/media/croatia-villa-garden-and-sea.jpg" alt="Villa garden with a sun lounger and flowers above the Adriatic at golden hour" loading="lazy"><span class="gallery-cap">Villa, Croatia</span></div>
+        <div class="gallery-item"><video src="/media/croatia-villa-tour.mp4" poster="/media/croatia-villa-tour-poster.jpg" autoplay muted loop playsinline></video><span class="gallery-cap">Villa, Croatia</span></div>
+        <div class="gallery-item"><img src="/media/rescue-spa-glowing-shelf-new-york.jpg" alt="Glowing reclaimed-wood shelf with colorful serum bottles against a white brick wall at Rescue Spa, New York" loading="lazy"><span class="gallery-cap">Rescue Spa, NYC</span></div>
+        <div class="gallery-item"><img src="/media/champagne-over-the-city-lights-japan.jpg" alt="Sparkling wine and a flute in front of city lights at night in Tokyo, Japan" loading="lazy" style="object-position:60% 100%"><span class="gallery-cap">Tokyo, Japan</span></div>
+        <div class="gallery-item"><img src="/media/croatia-villa-pool.jpg" alt="Turquoise pool seen through floor-to-ceiling glass at a Croatian villa" loading="lazy" style="object-position:50% 80%"><span class="gallery-cap">Villa, Croatia</span></div>
+        <div class="gallery-item"><img src="/media/sunset-over-the-rocks-croatia.jpg" alt="Sunset over the sea and rocky shore in Croatia" loading="lazy"><span class="gallery-cap">Croatia</span></div>
+        <div class="gallery-item wide"><img src="/media/cafe-dior-menu-and-napkin-japan.jpg" alt="Café Dior menu and napkin on a set table in Japan" loading="lazy"><span class="gallery-cap">Café Dior, Japan</span></div>
+        <div class="gallery-item"><video src="/media/rescue-spa-lounge-new-york.mp4" poster="/media/rescue-spa-lounge-new-york-poster.jpg" autoplay muted loop playsinline></video><span class="gallery-cap">Rescue Spa, NYC</span></div>
+        <div class="gallery-item"><img src="/media/melanie-with-champagne-on-a-london-terrace.jpg" alt="Melanie with a glass of champagne on a flower-filled terrace in London" loading="lazy"><span class="gallery-cap">London, England</span></div>
+        <div class="gallery-item"><img src="/media/pink-flower-ceiling-bar-new-york.jpg" alt="Bar with a ceiling of pink flowers, New York" loading="lazy"><span class="gallery-cap">New York City</span></div>
+        <div class="gallery-item"><img src="/media/steps-down-to-turquoise-water-in-croatia.jpg" alt="Steps down to turquoise water in Croatia" loading="lazy"><span class="gallery-cap">Croatia</span></div>
       </div>
     </div>
     <div class="cat reveal" id="off-the-map">
@@ -607,12 +126,12 @@
         <p>You're not done being brave.</p>
       </div>
       <div class="cat-grid cat-grid-w">
-        <div class="gallery-item wide"><video src="media/video-1.mp4" poster="media/video-poster-1.jpg" autoplay muted loop playsinline></video><span class="gallery-cap">Passy, France</span></div>
-        <div class="gallery-item"><img src="media/snow-capped-alpine-peaks-from-a-high-viewpoin.jpg" alt="Snow-capped Alpine peaks from a high viewpoint" loading="lazy"><span class="gallery-cap">French Alps</span></div>
-        <div class="gallery-item"><img src="media/vintage-chairs-on-a-lakeside-porch-idaho.jpg" alt="Vintage chairs on a lakeside porch, Idaho" loading="lazy"><span class="gallery-cap">Idaho backcountry</span></div>
-        <div class="gallery-item wide"><img src="media/alpenglow-over-the-mont-blanc-massif-at-sunse.jpg" alt="Alpenglow over the Mont Blanc massif at sunset" loading="lazy"><span class="gallery-cap">French Alps</span></div>
-        <div class="gallery-item"><img src="media/marina-at-dusk-near-burgdorf-idaho.jpg" alt="Marina at dusk near Burgdorf, Idaho" loading="lazy"><span class="gallery-cap">Idaho backcountry</span></div>
-        <div class="gallery-item"><video src="media/video-3.mp4" poster="media/video-poster-3.jpg" autoplay muted loop playsinline></video><span class="gallery-cap">Croatia</span></div>
+        <div class="gallery-item wide"><video src="/media/video-1.mp4" poster="/media/video-poster-1.jpg" autoplay muted loop playsinline></video><span class="gallery-cap">Passy, France</span></div>
+        <div class="gallery-item"><img src="/media/snow-capped-alpine-peaks-from-a-high-viewpoin.jpg" alt="Snow-capped Alpine peaks from a high viewpoint" loading="lazy"><span class="gallery-cap">French Alps</span></div>
+        <div class="gallery-item"><img src="/media/vintage-chairs-on-a-lakeside-porch-idaho.jpg" alt="Vintage chairs on a lakeside porch, Idaho" loading="lazy"><span class="gallery-cap">Idaho backcountry</span></div>
+        <div class="gallery-item wide"><img src="/media/alpenglow-over-the-mont-blanc-massif-at-sunse.jpg" alt="Alpenglow over the Mont Blanc massif at sunset" loading="lazy"><span class="gallery-cap">French Alps</span></div>
+        <div class="gallery-item"><img src="/media/marina-at-dusk-near-burgdorf-idaho.jpg" alt="Marina at dusk near Burgdorf, Idaho" loading="lazy"><span class="gallery-cap">Idaho backcountry</span></div>
+        <div class="gallery-item"><video src="/media/video-3.mp4" poster="/media/video-poster-3.jpg" autoplay muted loop playsinline></video><span class="gallery-cap">Croatia</span></div>
       </div>
     </div>
   </div>
@@ -626,7 +145,8 @@
         <h2>Your destination, seen by the women who book the nice room.</h2>
         <p>I partner with destinations, boutique hotels, and travel brands to reach women 40+ who travel well, plan even better, and actually use their vacation days. Every collaboration shows up on TikTok and in a long-form Substack dispatch, told honestly enough that people trust it.</p>
         <div class="partners-actions">
-          <a class="btn-primary" href="mailto:melanie@mhoptimize.com?subject=Media%20kit%20request">Request the media kit <span class="arrow">→</span></a>
+          <a class="btn-primary" href="/hotel-ugc/">See hotel packages <span class="arrow">→</span></a>
+          <a class="partners-email" href="/media-kit.pdf" target="_blank" rel="noopener">View the media kit (PDF)</a>
           <a class="partners-email" href="mailto:melanie@mhoptimize.com">melanie@mhoptimize.com</a>
         </div>
       </div>
@@ -652,7 +172,7 @@
           <div class="phone-frame">
             <div class="phone-screen">
               <div class="phone-notch"></div>
-              <video src="media/sheraton-the-hotel.mp4" poster="media/sheraton-the-hotel-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+              <video src="/media/sheraton-the-hotel.mp4" poster="/media/sheraton-the-hotel-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
               <button class="sound-btn" type="button" aria-label="Turn sound on">Sound on</button>
             </div>
           </div>
@@ -662,7 +182,7 @@
           <div class="phone-frame">
             <div class="phone-screen">
               <div class="phone-notch"></div>
-              <video src="media/sheraton-moms-staycation.mp4" poster="media/sheraton-moms-staycation-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+              <video src="/media/sheraton-moms-staycation.mp4" poster="/media/sheraton-moms-staycation-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
               <button class="sound-btn" type="button" aria-label="Turn sound on">Sound on</button>
             </div>
           </div>
@@ -672,7 +192,7 @@
           <div class="phone-frame">
             <div class="phone-screen">
               <div class="phone-notch"></div>
-              <video src="media/croatia-villa-tour.mp4" poster="media/croatia-villa-tour-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
+              <video src="/media/croatia-villa-tour.mp4" poster="/media/croatia-villa-tour-poster.jpg" autoplay muted loop playsinline preload="metadata"></video>
             </div>
           </div>
           <figcaption>Croatia: Adriatic Villa</figcaption>
@@ -689,11 +209,11 @@
   <div class="wrap section-pad">
     <div class="section-head reveal">
       <h2>Recent dispatches</h2>
-      <p>The long version of what you saw on TikTok: where I stayed, what it cost, what I'd tweak next time, and what I'd book again in a heartbeat.</p>
+      <p>The long version of what you saw on TikTok: where I stayed, what I'd tweak next time, and what I'd book again in a heartbeat.</p>
     </div>
     <div class="card-grid" id="dispatch-grid">
       <article class="postcard reveal">
-        <div class="postcard-top"><img src="media/pink-flower-ceiling-bar-new-york.jpg" alt="Pink paper flowers hanging from an ornate bar ceiling in New York City" style="object-position:center 30%;"><span class="postcard-loc">New York City</span></div>
+        <div class="postcard-top"><img src="/media/pink-flower-ceiling-bar-new-york.jpg" alt="Pink paper flowers hanging from an ornate bar ceiling in New York City" style="object-position:center 30%;"><span class="postcard-loc">New York City</span></div>
         <div class="postcard-body">
           <h3><a href="https://melanieoutofoffice.substack.com/p/3-things-to-do-in-nyc-when-it-rains" target="_blank" rel="noopener" style="color:inherit; text-decoration:none;">3 Things to Do in NYC When It Rains and You Learn the Hard Way Why You Don't Stand Near the Curb</a></h3>
           <p>New York is the Big Apple, the city that never sleeps, and about a dozen other nicknames that are, in real life, a lot less amazing when you're in the middle of it getting rained on. A downpour can turn even the most seasoned (aka jaded) New Yorker into a soggy mess.</p>
@@ -702,7 +222,7 @@
       </article>
       
 <article class="postcard reveal">
-        <div class="postcard-top"><img src="media/paragliding-above-the-french-alps-near-passy.jpg" alt="Paragliding above the French Alps near Passy"><span class="postcard-loc">Passy, French Alps</span></div>
+        <div class="postcard-top"><img src="/media/paragliding-above-the-french-alps-near-passy.jpg" alt="Paragliding above the French Alps near Passy"><span class="postcard-loc">Passy, French Alps</span></div>
         <div class="postcard-body">
           <h3><a href="https://melanieoutofoffice.substack.com/p/just-a-quick-flight-above-the-clouds" target="_blank" rel="noopener" style="color:inherit; text-decoration:none;">Just a Quick Flight Above the Clouds</a></h3>
           <p>What it actually takes to say yes to the thing that scares you a little, and why that's kinda the whole point. Being uncomfortable is something we spend a lot of our lives trying to avoid.</p>
@@ -710,7 +230,7 @@
         </div>
       </article>
 <article class="postcard reveal">
-        <div class="postcard-top"><img src="media/bozeman-bike-tours-rental-sign-montana.jpg" alt="Bozeman Bike Tours rental sign, Montana"><span class="postcard-loc">Bozeman, Montana</span></div>
+        <div class="postcard-top"><img src="/media/bozeman-bike-tours-rental-sign-montana.jpg" alt="Bozeman Bike Tours rental sign, Montana"><span class="postcard-loc">Bozeman, Montana</span></div>
         <div class="postcard-body">
           <h3><a href="https://substack.com/@followingthehorizon/note/p-210931156" target="_blank" rel="noopener" style="color:inherit; text-decoration:none;">Bozeman, Montana, As Seen from a Bicycle</a></h3>
           <p>When the stunning Rocky Mountain views surrounding Bozeman are hidden behind clouds, there's a good alternative: get on a bicycle and explore the town itself.</p>
@@ -718,7 +238,7 @@
         </div>
       </article>
 <article class="postcard reveal">
-        <div class="postcard-top"><img src="media/historic-burgdorf-cabin-sign-idaho-backcountr.jpg" alt="Historic Burgdorf cabin sign, Idaho backcountry"><span class="postcard-loc">Burgdorf, Idaho</span></div>
+        <div class="postcard-top"><img src="/media/historic-burgdorf-cabin-sign-idaho-backcountr.jpg" alt="Historic Burgdorf cabin sign, Idaho backcountry"><span class="postcard-loc">Burgdorf, Idaho</span></div>
         <div class="postcard-body">
           <h3><a href="https://melanieoutofoffice.substack.com/p/burgdorf-idaho" target="_blank" rel="noopener" style="color:inherit; text-decoration:none;">Wild West Still Has a Hot Tub</a></h3>
           <p>In a very secluded place called Idaho, lies a rustic, almost ghost town little settlement called Burgdorf.</p>
@@ -726,7 +246,7 @@
         </div>
       </article>
       <article class="postcard reveal">
-        <div class="postcard-top"><img src="media/canal-side-church-in-venice-at-dusk.jpg" alt="Canal-side church in Venice at dusk"><span class="postcard-loc">Venice, Italy</span></div>
+        <div class="postcard-top"><img src="/media/canal-side-church-in-venice-at-dusk.jpg" alt="Canal-side church in Venice at dusk"><span class="postcard-loc">Venice, Italy</span></div>
         <div class="postcard-body">
           <h3><a href="https://melanieoutofoffice.substack.com/p/venice-after-dark" target="_blank" rel="noopener" style="color:inherit; text-decoration:none;">Venice After Dark</a></h3>
           <p>Beautiful, brooding, and not telling. This past January I spent a week in Venice — my first visit, despite years of traveling through the rest of Italy, to this dark and mysterious lagoon.</p>
@@ -743,7 +263,7 @@
     <h2 class="reveal">Eleven have become stories so far. The rest are still negotiating.</h2>
     <div class="dest-list reveal">
       <div class="dest-item"><span class="idx">01</span>France</div>
-      <div class="dest-item"><span class="idx">02</span>Croatia</div>
+      <a class="dest-item" href="/croatia/"><span class="idx">02</span>Croatia</a>
       <div class="dest-item"><span class="idx">03</span>Switzerland</div>
       <div class="dest-item"><span class="idx">04</span>Portugal</div>
       <div class="dest-item"><span class="idx">05</span>Spain</div>
@@ -761,16 +281,13 @@
   <div class="wrap section-pad">
     <h2 class="reveal">Set your own out-of-office.</h2>
     <p class="reveal">One dispatch a month, straight to your inbox. No algorithm deciding whether you see it — I checked.</p>
-    <form class="sub-form reveal" onsubmit="event.preventDefault(); window.open('https://melanieoutofoffice.substack.com', '_blank');">
-      <input type="email" placeholder="you@email.com" required aria-label="Email address">
-      <button class="btn-primary" type="submit">Subscribe →</button>
-    </form>
-    <div class="sub-note">Opens Melanie, Out of Office on Substack</div>
+    <iframe class="sub-embed" src="https://melanieoutofoffice.substack.com/embed" title="Subscribe to Melanie Out of Office" loading="lazy"></iframe>
   </div>
 </section>
 
 <footer>
   <div class="wrap">
+    <div class="footer-pages"><a href="/hotel-ugc/">Hotel UGC</a><a href="/croatia/">Croatia</a><a href="/solo-travel-women-over-40/">Solo travel after 40</a></div>
     <div>© 2026 Melanie Hedrick · Melanie, Out of Office</div>
     <div class="footer-links"><a href="mailto:melanie@mhoptimize.com">melanie@mhoptimize.com</a><div class="social-row"><a class="social" href="https://www.tiktok.com/@melanie.outofoffice" target="_blank" rel="noopener" aria-label="TikTok" title="TikTok"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12.525.02c1.31-.02 2.61-.01 3.91-.02.08 1.53.63 3.09 1.75 4.17 1.12 1.11 2.7 1.62 4.24 1.79v4.03c-1.44-.05-2.89-.35-4.2-.97-.57-.26-1.1-.59-1.62-.93-.01 2.92.01 5.84-.02 8.75-.08 1.4-.54 2.79-1.35 3.94-1.31 1.92-3.58 3.17-5.91 3.21-1.43.08-2.86-.31-4.08-1.03-2.02-1.19-3.44-3.37-3.65-5.71-.02-.5-.03-1-.01-1.49.18-1.9 1.12-3.72 2.58-4.96 1.66-1.44 3.98-2.13 6.15-1.72.02 1.48-.04 2.96-.04 4.44-.99-.32-2.15-.23-3.02.37-.63.41-1.11 1.04-1.36 1.75-.21.51-.15 1.07-.14 1.61.24 1.64 1.82 3.02 3.5 2.87 1.12-.01 2.19-.66 2.77-1.61.19-.33.4-.67.41-1.06.1-1.79.06-3.57.07-5.36.01-4.03-.01-8.05.02-12.07z"/></svg></a><a class="social" href="https://www.instagram.com/melanie.outofoffice/" target="_blank" rel="noopener" aria-label="Instagram" title="Instagram"><svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4.2"/><circle cx="17.4" cy="6.6" r="1.1" fill="currentColor" stroke="none"/></svg></a><a class="social" href="https://www.facebook.com/melanie.hedrick.2025" target="_blank" rel="noopener" aria-label="Facebook" title="Facebook"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M13.5 22v-8h2.7l.4-3.2h-3.1V8.8c0-.9.3-1.6 1.6-1.6h1.7V4.4c-.3 0-1.3-.1-2.5-.1-2.5 0-4.1 1.5-4.1 4.2v2.3H7.5V14h2.7v8h3.3z"/></svg></a><a class="social" href="https://melanieoutofoffice.substack.com" target="_blank" rel="noopener" aria-label="Substack" title="Substack"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M21 7.2H3V5h18v2.2zM3 9.4V21l9-5.1 9 5.1V9.4H3zM21 1H3v2.2h18V1z"/></svg></a></div></div>
   </div>
