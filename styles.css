@@ -525,3 +525,4 @@
   a.gallery-cap{ text-decoration:none; z-index:3; }
   a.gallery-item:hover .gallery-cap, a.gallery-cap:hover{ background:var(--dusk); }
   a.gallery-item:focus-visible, a.gallery-cap:focus-visible{ outline:3px solid var(--gold); outline-offset:3px; }
+  .destinations .eyebrow-dark{ margin-bottom:28px; }
