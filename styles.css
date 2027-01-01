@@ -520,3 +520,8 @@
   .playing .play-btn::before, .playing .play-btn::after{ opacity:0; }
   .play-btn ~ .sound-btn{ display:none; } .playing .play-btn ~ .sound-btn{ display:block; }
   @media (max-width:560px){ .play-btn::before{ width:46px; height:46px; } .play-btn::after{ border-width:8px 0 8px 13px; } }
+  /* ---------- LINKED PHOTOS ---------- */
+  a.gallery-item{ display:block; color:inherit; text-decoration:none; }
+  a.gallery-cap{ text-decoration:none; z-index:3; }
+  a.gallery-item:hover .gallery-cap, a.gallery-cap:hover{ background:var(--dusk); }
+  a.gallery-item:focus-visible, a.gallery-cap:focus-visible{ outline:3px solid var(--gold); outline-offset:3px; }
