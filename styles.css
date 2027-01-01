@@ -527,3 +527,11 @@
   a.gallery-item:focus-visible, a.gallery-cap:focus-visible{ outline:3px solid var(--gold); outline-offset:3px; }
   .destinations .eyebrow-dark{ margin-bottom:28px; }
   .subscribe h2 + .sub-embed{ margin-top:34px; }
+  /* ---------- LARGER DESTINATIONS ---------- */
+  .destinations .eyebrow-dark{ font-size:16px; }
+  .destinations .dest-item{ font-size:20px; padding-top:24px; padding-bottom:24px; }
+  .destinations .dest-item .idx{ font-size:15px; }
+  .destinations a.dest-item{ color:var(--gold); font-weight:700; text-decoration:underline; text-underline-offset:6px; text-decoration-thickness:1.5px; }
+  .destinations a.dest-item .idx{ display:inline-block; text-decoration:none; font-weight:400; }
+  .destinations a.dest-item:hover, .destinations a.dest-item:focus-visible{ background:rgba(232,168,80,.14); color:#fff; }
+  @media (max-width:560px){ .destinations .eyebrow-dark{ font-size:14px; } .destinations .dest-item{ font-size:19px; } }
